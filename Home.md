@@ -5,3 +5,9 @@ Our primary goal is to ensure a reliable and seamless shopping experience, provi
 ***
 
 Juan Felipe Florez, Isabella Marquez, Santiago Henao, Johan Mesa
+
+
+***
+[https://github.com/jfelipefg17/BookStoreProject/wiki/Deliverable](Deliverable)
+***
+***
