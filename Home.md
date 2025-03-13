@@ -11,12 +11,15 @@ Juan Felipe Florez, Isabella Marquez, Santiago Henao, Johan Mesa
 
 ***
 (Deliverable)
+
 [https://github.com/jfelipefg17/BookStoreProject/wiki/Deliverable]
 
 ***
 (Programming Rules)
+
 [https://github.com/jfelipefg17/BookStoreProject/wiki/Programming-Rules]
 
 ***
 (Programming Style Guide)
+
 [https://github.com/jfelipefg17/BookStoreProject/wiki/Programming-Style-Guide]
