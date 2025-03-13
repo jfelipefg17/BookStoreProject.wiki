@@ -17,7 +17,7 @@ Con este proyecto no solo se facilitará la compra de libros de manera rápida y
  
 Diagrama de clases
 
-![Uploading WhatsApp Image 2025-02-12 at 08.06.16.jpeg…]()
+![Uploading WhatsApp Image 2025-02-12 at 08.06.16.jpeg](https://github.com/user-attachments/assets/180d2bdd-48ed-4215-9616-4868b50f26e6)
 
 ***
 
