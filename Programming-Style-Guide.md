@@ -37,9 +37,6 @@ Actualizar la rama local con los últimos cambios antes de trabajar:
 
 git pull origin dev
 
-
-
-
 2. Estructura de ramas en el repositorio
 
 main: Solo versiones estables y funcionales. No se toca directamente.
@@ -48,18 +45,13 @@ dev: Aquí se prueban los cambios antes de ir a main.
 
 Para cada nueva funcionalidad o corrección, se crea una rama desde dev, se prueba y luego se hace un Pull Request a dev.
 
-
-
-
 3. Convenciones de nombres y código
-
 
 3.1 Nombres de Ramas
 
 Usar nombres descriptivos en minúsculas y separados por guiones.
 
 Ejemplo: agregando-entidad-cliente, corrigiendo-bug-login
-
 
 3.2 Estilo de Código
 
@@ -77,7 +69,6 @@ Constantes: UPPER_CASE (TASA_INTERES, MAX_USUARIOS)
 
 Evitar nombres genéricos (datos, variable1), usar nombres descriptivos.
 
-
 3.3 Comentarios y Commits
 
 Comentar el código de manera clara y útil.
@@ -90,10 +81,6 @@ public double calcularPrecio(double precio) {
 Mensajes de commit deben ser específicos
 
 git commit -m "Agregada validación en el controlador de usuario"
-
-
-
-
 
 4. Buenas prácticas generales
 
@@ -119,3 +106,4 @@ Si una rama eliminada sigue apareciendo en remoto, eliminarla con:
 git push origin --delete nombre-de-la-rama
 
 Siguiendo estas reglas, mantendremos un código limpio, estructurado y un flujo de trabajo organizado en GitHub. 🚀
+
