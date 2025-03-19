@@ -23,6 +23,8 @@ Diagrama de clases
 
 Diagrama de arquitectura
 
+ 
+![image](https://github.com/user-attachments/assets/9e1bea44-296d-4e29-a2ed-abc112dbe21a)
 
 ***
 
